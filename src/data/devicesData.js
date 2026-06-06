@@ -1,0 +1,48 @@
+export const devicesData = [
+  {
+    id: 1,
+    hostname: "SRV-01",
+    ip: "192.168.0.10",
+    status: "online",
+    system: "Windows Server 2022",
+    ping: "2 ms",
+    location: "Datacenter Principal",
+  },
+  {
+    id: 2,
+    hostname: "SRV-02",
+    ip: "192.168.0.11",
+    status: "online",
+    system: "Ubuntu Server 24.04",
+    ping: "3 ms",
+    location: "Datacenter Principal",
+  },
+  {
+    id: 3,
+    hostname: "SW-CORE",
+    ip: "192.168.0.1",
+    status: "online",
+    system: "Cisco IOS",
+    ping: "1 ms",
+    location: "Sala de Rede",
+  },
+  {
+    id: 4,
+    hostname: "PRINTER-01",
+    ip: "192.168.0.50",
+    status: "offline",
+    system: "Lexmark MX722",
+    ping: "Sem resposta",
+    location: "Financeiro",
+    uptime: "0%"
+  },
+  {
+    id: 5,
+    hostname: "CAM-01",
+    ip: "192.168.0.80",
+    status: "online",
+    system: "Hikvision",
+    ping: "5 ms",
+    location: "Recepção",
+  },
+];
